@@ -1,10 +1,10 @@
-## ⚡ Projeto de Instalações Elétricas Residenciais – TCC
+# ⚡ Projeto de Instalações Elétricas Residenciais – TCC
 
 Este repositório apresenta o desenvolvimento completo de um projeto de instalações elétricas residenciais de baixa tensão, realizado como Trabalho de Conclusão de Curso (TCC) em Engenharia Elétrica, no Centro Universitário Hermínio Ometto – Araras/SP.
 
 O projeto foi desenvolvido com base nas normas ABNT NBR 5410, NBR 5444, NBR ISO/CIE 8995-1 e DIS-NOR-030 da Elektro, considerando uma edificação multifamiliar com 16 unidades.
 
-## 📌 Objetivos do Projeto
+# 📌 Objetivos do Projeto
 
 * Aplicar as normas técnicas para garantir segurança, eficiência e viabilidade do projeto elétrico residencial;
 
@@ -12,7 +12,7 @@ O projeto foi desenvolvido com base nas normas ABNT NBR 5410, NBR 5444, NBR ISO/
 
 * Gerar documentação técnica confiável e aplicável para futuras execuções ou estudos.
 
-## 🔍 Conteúdo Técnico 
+# 🔍 Conteúdo Técnico 
 
 O projeto contempla todas as etapas de planejamento elétrico para uma edificação residencial:
 
@@ -56,13 +56,12 @@ O projeto contempla todas as etapas de planejamento elétrico para uma edificaç
 
 * Word – Documentação e formatação do relatório técnico
 
-## 👤 Autor Bruno Henrique de Oliveira
+# 👤 Autor Bruno Henrique de Oliveira
 
-## 🏫 Instituição Centro Universitário Hermínio Ometto – Araras/SP 
-      Curso: Engenharia Elétrica 
+# 🏫 Instituição Centro Universitário Hermínio Ometto – Araras/SP , Curso: Engenharia Elétrica 
 
-## ⚠️ Restrições de Uso Este projeto tem finalidade exclusivamente acadêmica e didática. Não deve ser utilizado em instalações reais sem análise técnica e validação por profissional habilitado. Uso comercial é proibido sem autorização expressa do autor.
+# ⚠️ Restrições de Uso Este projeto tem finalidade exclusivamente acadêmica e didática. Não deve ser utilizado em instalações reais sem análise técnica e validação por profissional habilitado. Uso comercial é proibido sem autorização expressa do autor.
 
-## ✉️ Contato Bruno Henrique de Oliveira 
-brunhenriq17@gmail.com
-https://www.linkedin.com/in/bruno-henriq/
+# ✉️ Contato Bruno Henrique de Oliveira 
+# brunhenriq17@gmail.com
+# https://www.linkedin.com/in/bruno-henriq/
